@@ -8,16 +8,16 @@ az extension add --upgrade -n standbypool
 
 #Vars
 #Adjust the three below if different
-RG=guiddepoc-rg2
+RG=
 LOC=swedencentral
-ACR=guiddepoc1
+ACR=ACR
 CPU=4
 MEM=4
 COUNT=10
 
 PROFILE_NAME=poc-profile
 POOL_NAME=poc-pool
-IMAGE="guiddepoc1-hna6fgavgfa0gebk.azurecr.io/sample/bigimage:v2"
+IMAGE="IMAGE FQDN"
 SUBID=$(az account show --query id -o tsv)
 
 echo "=== Creating Container Group Profile ==="
